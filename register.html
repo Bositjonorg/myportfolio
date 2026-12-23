@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registratsiya</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+    <div class="register-container">
+<h1>Ro'yhatdan o'tish</h1>
+<p class="subtitle">Hisob yaratish uchun ma'lumotlaringgizni kiriting!</p>
+<form id="registerForm">
+<label form="name">Ism va Familya</label>
+<input 
+id="name"
+type="text"
+placeholder="Ismingizni kiriting!" required
+>
+<label form="Email">Email</label>
+<input
+id="Email"
+type="email"
+placeholder="example123@gmail.com" required
+>
+<label form="Password">Parolinggizni kiriting</label>
+<input
+id="Password"
+type="password"
+placeholder="Parolinggizni kiriting"
+>
+<label form="ConfirmPassword">Qaytaring!</label>
+<input
+id="ConfirmPassword"
+type="password"
+placeholder="Repeat it!" required
+>
+<button type="submit">Ro'yhatdan o'tish</button>
+<p id="messager"></p>
+</form>
+<p class="login-text">Akkauntingbormi?<a href="#">Kirish</a></p>
+    </div>
+    <script src="register.js"></script>
+</body>
+</html>
